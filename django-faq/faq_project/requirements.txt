@@ -1,0 +1,19 @@
+# Django framework
+Django>=4.2
+
+# Django REST Framework for API support
+djangorestframework
+
+# Redis support for caching
+django-redis
+redis
+
+# Google Translate API for automatic translations
+googletrans==4.0.0-rc1
+
+# WYSIWYG Editor (Django CKEditor)
+django-ckeditor
+
+# Additional dependencies (optional but useful)
+gunicorn  # For production deployment
+python-dotenv  # For environment variables management
